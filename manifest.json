@@ -1,7 +1,7 @@
 {
   "name": "밤타지트 공략집!!",
-  "short_name": "밤타지트",
-  "description": "판타지트 콜라보 카페 굿즈 계산기·컬렉팅·교환·일정",
+  "short_name": "밤타지트 공략집",
+  "description": "판타지트 밤은 부드러워라 콜라보 카페 어쩌구",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
