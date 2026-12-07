@@ -1,6 +1,6 @@
 /* 밤타지트 공략집 - 오프라인용 서비스워커
    업데이트가 안 보이면 아래 VER 숫자를 올려서 올려주세요 */
-const VER='bamtasit-v4';
+const VER='bamtasit-v5';
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(VER).then(c=>c.add('./').catch(()=>{})))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==VER).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
